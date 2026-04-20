@@ -6,5 +6,5 @@ My Hobbies are - Gaming, Coding.
 New Branch - newfeature
 Quotes 1
 
-New Branch2 - newfeature2
-Quotes 2
+New Branch3 - newfeature3
+Quotes 3
